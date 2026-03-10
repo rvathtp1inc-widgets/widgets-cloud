@@ -1,0 +1,12 @@
+{
+  "name": "widgets-cloud",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @widgets-cloud/api dev",
+    "dev:dashboard": "pnpm --filter @widgets-cloud/dashboard dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  }
+}
